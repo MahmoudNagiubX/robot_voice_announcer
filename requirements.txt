@@ -1,0 +1,8 @@
+# Runtime dependencies
+pygame
+paho-mqtt
+python-dotenv
+
+# Linux/Raspberry Pi only — skipped automatically on Windows/macOS
+gpiozero; platform_system == "Linux"
+lgpio; platform_system == "Linux"

@@ -1,0 +1,18 @@
+[Unit]
+Description=Robot Voice Announcer (MQTT mode)
+After=network-online.target sound.target
+Wants=network-online.target sound.target
+
+[Service]
+Type=simple
+User=pi
+WorkingDirectory=/home/pi/robot_voice_announcer
+EnvironmentFile=/home/pi/robot_voice_announcer/.env
+ExecStart=/home/pi/robot_voice_announcer/venv/bin/python /home/pi/robot_voice_announcer/src/main.py --mode mqtt
+Restart=always
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+
+[Install]
+WantedBy=multi-user.target

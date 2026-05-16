@@ -1,0 +1,9 @@
+Welcome everyone to the Embedded Artificial Intelligence workshop, from Strategies to Mechanisms.
+
+I am the Intelligent Navigation Robot, designed and developed by Team InnoVatronics from ECU, the Egyptian Chinese University.
+
+Team InnoVatronics is honored to participate in this special event, and we are happy to be here today to present an experience that combines artificial intelligence, robotics, and practical innovation.
+
+We would also like to extend our sincere thanks and appreciation to the Ministry of Military Production, His Excellency the Minister of Military Production, Dr. Eng. Salah, and the Science and Technology Center for the kind invitation and the excellent organization of this event.
+
+We wish you a successful and productive event.
